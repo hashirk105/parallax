@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tests / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# App data (never commit: contains API keys and investigation records)
+.osint-workbench/
+*.db
+*.db-wal
+*.db-shm
+secrets.json
+settings.json
+osintwb.log
+cache/
+
+# Local reports
+*-report.pdf
+*-report.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Keep the committed demo reports (the ignore rules above would otherwise skip them)
+!examples/sample-report.pdf
+!examples/sample-report.xlsx

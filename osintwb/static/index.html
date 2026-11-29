@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallax — OSINT workbench</title>
+<link rel="stylesheet" href="/static/app.css">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <a class="brand" href="#/" aria-label="Parallax home">
+      <svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="45" cy="40" r="30" class="ring"/><circle cx="75" cy="40" r="30" class="ring"/><path d="M60 14.02 A30 30 0 0 1 60 65.98 A30 30 0 0 1 60 14.02 Z" class="lens"/></svg>
+      <span>PARALLAX</span>
+    </a>
+    <nav>
+      <a href="#/" data-nav="home">New investigation</a>
+      <a href="#/history" data-nav="history">Case history</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <div class="rail-foot" id="rail-foot"></div>
+  </aside>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
